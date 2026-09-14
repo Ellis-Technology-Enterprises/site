@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ellis Technology Enterprises</title>
+<meta name="description" content="Ellis Technology Enterprises is building FPGA-based edge AI hardware and growing toward custom chip design and embedded R&D, committed to non-dilutive funding through grants and contract engineering instead of venture capital.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a href="#top" class="mark">Ellis Technology Enterprises</a>
+  <nav class="toplinks">
+    <a href="#mission">Mission</a>
+    <a href="#phases">Phases</a>
+    <a href="#pipeline">Pipeline</a>
+    <a href="#founder">Founder</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-glow hero-glow-mint" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow-gold" aria-hidden="true"></div>
+    <h1>
+      <span class="line">Building toward edge AI hardware,</span>
+      <span class="line">one FPGA stage at a time.</span>
+    </h1>
+    <p class="hero-sub">We're laying the groundwork on FPGA now, reusable IP blocks that build toward an edge AI accelerator, with contract R&amp;D across embedded systems and custom chip design as the next phase.</p>
+    <div class="hero-actions">
+      <a class="btn-fill" href="#phases">See the roadmap</a>
+      <a class="btn-line" href="https://github.com/MintyTheCoder" target="_blank" rel="noopener">GitHub &#8594;</a>
+    </div>
+  </section>
+
+  <section id="mission" class="band band-paper">
+    <div class="band-inner mission-grid">
+      <div class="mission-head">
+        <h2>Mission</h2>
+        <p>Ellis Technology Enterprises advances hardware and the people who build it, through four connected lines of work. Edge AI is the current flagship product line, not the whole of what we do.</p>
+      </div>
+      <ol class="mission-list">
+        <li>
+          <span class="mission-num">1</span>
+          <div>
+            <h3>Research</h3>
+            <p>Original work on FPGA architectures for on-device inference and edge AI.</p>
+          </div>
+        </li>
+        <li>
+          <span class="mission-num">2</span>
+          <div>
+            <h3>Products</h3>
+            <p>Edge AI hardware built to be owned outright, starting with an FPGA accelerator pipeline and moving toward custom silicon.</p>
+          </div>
+        </li>
+        <li>
+          <span class="mission-num">3</span>
+          <div>
+            <h3>Services</h3>
+            <p>Contract R&amp;D in embedded systems, firmware, and chip design for clients who need hardware expertise on demand.</p>
+          </div>
+        </li>
+        <li>
+          <span class="mission-num">4</span>
+          <div>
+            <h3>Education</h3>
+            <p>Teaching the hardware and firmware skills this work depends on, so the field has more people who can build it.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="phases" class="band band-dark">
+    <div class="band-inner">
+      <h2>Phases</h2>
+      <p class="band-lede">Three phases, run in order. Each one funds and informs the next.</p>
+      <ol class="phase-list">
+        <li>
+          <span class="phase-num">01</span>
+          <div class="phase-body">
+            <div class="phase-title-row">
+              <h3>Edge AI hardware</h3>
+              <span class="tag tag-active">Active</span>
+            </div>
+            <p>A beachhead built on the Sipeed Tang Nano 9K FPGA: controllers and reusable IP blocks laying the groundwork for on-device inference.</p>
+          </div>
+        </li>
+        <li>
+          <span class="phase-num">02</span>
+          <div class="phase-body">
+            <div class="phase-title-row">
+              <h3>Contract R&amp;D</h3>
+              <span class="tag">Planned</span>
+            </div>
+            <p>Custom chips, embedded systems, and firmware built for outside clients, funded by non-dilutive revenue rather than outside equity.</p>
+          </div>
+        </li>
+        <li>
+          <span class="phase-num">03</span>
+          <div class="phase-body">
+            <div class="phase-title-row">
+              <h3>Consumer products</h3>
+              <span class="tag">Planned</span>
+            </div>
+            <p>Mass-market hardware built on the accelerator and process work proven out in phases one and two.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="pipeline" class="band band-paper">
+    <div class="band-inner">
+      <h2>Pipeline</h2>
+      <p class="band-lede">Current build: an FPGA pipeline on the Sipeed Tang Nano 9K, staged so each block becomes reusable IP for the next.</p>
+      <p class="flow" aria-label="UART FSM leads to LCD Pixel-Clock Controller, then a planned Custom Microcontroller, then a planned AI Accelerator">
+        <span class="flow-step">UART Rx/Tx FSM</span>
+        <span class="flow-arrow">&#8594;</span>
+        <span class="flow-step">LCD Pixel-Clock Controller</span>
+        <span class="flow-arrow">&#8594;</span>
+        <span class="flow-step flow-future">Custom Microcontroller</span>
+        <span class="flow-arrow">&#8594;</span>
+        <span class="flow-step flow-future">AI Accelerator</span>
+      </p>
+      <p class="pipeline-note">Target hardware: Gowin GW1NR-9C, 8,640 LUTs, 27&nbsp;MHz oscillator, 4.3&Prime; LCD. The UART module from Stage 1 carries forward as an IP block into Stage 2.</p>
+    </div>
+  </section>
+
+  <section id="founder" class="band band-dark">
+    <div class="band-inner founder-inner">
+      <h2>Founder</h2>
+      <p class="pull">Montgomery Brown founded Ellis Technology Enterprises while studying Computer Engineering (Chip-Scale Integration) and Computer Science at Virginia Tech.</p>
+      <p>His work centers on FPGA architectures for edge AI, with a separate personal research track exploring on-device inference for wearable hardware. He holds officer roles in NSBE Region II and the Student African American Brotherhood at Virginia Tech.</p>
+      <a class="btn-line" href="https://mintythecoder.github.io/portfolio/" target="_blank" rel="noopener">Full portfolio &#8594;</a>
+    </div>
+  </section>
+
+</main>
+
+<footer id="contact" class="band band-paper">
+  <div class="band-inner footer-inner">
+    <h2>Contact</h2>
+    <div class="footer-links">
+      <a href="https://github.com/MintyTheCoder" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://mintythecoder.github.io/portfolio/" target="_blank" rel="noopener">Portfolio</a>
+      <a href="mailto:techmanminty@gmail.com">Email</a>
+    </div>
+    <p class="footer-legal">&copy; 2026 Ellis Technology Enterprises LLC.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
