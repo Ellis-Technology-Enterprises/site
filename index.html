@@ -28,14 +28,16 @@
   <section class="hero">
     <div class="hero-glow hero-glow-mint" aria-hidden="true"></div>
     <div class="hero-glow hero-glow-gold" aria-hidden="true"></div>
-    <h1>
-      <span class="line">Building toward edge AI hardware,</span>
-      <span class="line">one FPGA stage at a time.</span>
-    </h1>
-    <p class="hero-sub">We're laying the groundwork on FPGA now, reusable IP blocks that build toward an edge AI accelerator, with contract R&amp;D across embedded systems and custom chip design as the next phase.</p>
-    <div class="hero-actions">
-      <a class="btn-fill" href="#phases">See the roadmap</a>
-      <a class="btn-line" href="https://github.com/MintyTheCoder" target="_blank" rel="noopener">GitHub &#8594;</a>
+    <div class="band-inner hero-inner">
+      <h1>
+        <span class="line">Building toward edge AI hardware,</span>
+        <span class="line">one FPGA stage at a time.</span>
+      </h1>
+      <p class="hero-sub">We're laying the groundwork on FPGA now, reusable IP blocks that build toward an edge AI accelerator, with contract R&amp;D across embedded systems and custom chip design as the next phase.</p>
+      <div class="hero-actions">
+        <a class="btn-fill" href="#phases">See the roadmap</a>
+        <a class="btn-line" href="https://github.com/MintyTheCoder" target="_blank" rel="noopener">GitHub &#8594;</a>
+      </div>
     </div>
   </section>
 
@@ -50,7 +52,7 @@
           <span class="mission-num">1</span>
           <div>
             <h3>Research</h3>
-            <p>Original work on FPGA architectures for on-device inference and edge AI.</p>
+            <p>Research on FPGA and embedded hardware for on-device inference and edge AI, beginning with the Stage 1 FPGA build.</p>
           </div>
         </li>
         <li>
@@ -64,14 +66,14 @@
           <span class="mission-num">3</span>
           <div>
             <h3>Services</h3>
-            <p>Contract R&amp;D in embedded systems, firmware, and chip design for clients who need hardware expertise on demand.</p>
+            <p>Planned contract R&amp;D in embedded systems, firmware, and chip design for clients who need hardware expertise on demand.</p>
           </div>
         </li>
         <li>
           <span class="mission-num">4</span>
           <div>
             <h3>Education</h3>
-            <p>Teaching the hardware and firmware skills this work depends on, so the field has more people who can build it.</p>
+            <p>Ellis Explains Tech is our educational channel, explaining how technology works. Follow along on <a href="https://www.youtube.com/channel/UCLMREgksYYDBHUiebjNbN7Q" target="_blank" rel="noopener noreferrer">YouTube</a>, <a href="https://www.tiktok.com/@ellisexplainstech" target="_blank" rel="noopener noreferrer">TikTok</a>, and <a href="https://www.instagram.com/ellisexplainstech/" target="_blank" rel="noopener noreferrer">Instagram</a>.</p>
           </div>
         </li>
       </ol>
@@ -122,13 +124,10 @@
       <h2>Pipeline</h2>
       <p class="band-lede">Current build: an FPGA pipeline on the Sipeed Tang Nano 9K, staged so each block becomes reusable IP for the next.</p>
       <p class="flow" aria-label="UART FSM leads to LCD Pixel-Clock Controller, then a planned Custom Microcontroller, then a planned AI Accelerator">
-        <span class="flow-step">UART Rx/Tx FSM</span>
-        <span class="flow-arrow">&#8594;</span>
-        <span class="flow-step">LCD Pixel-Clock Controller</span>
-        <span class="flow-arrow">&#8594;</span>
-        <span class="flow-step flow-future">Custom Microcontroller</span>
-        <span class="flow-arrow">&#8594;</span>
-        <span class="flow-step flow-future">AI Accelerator</span>
+        <span class="flow-unit"><span class="flow-step">UART Rx/Tx FSM</span><span class="flow-arrow" aria-hidden="true">&#8594;</span></span>
+        <span class="flow-unit"><span class="flow-step">LCD Pixel-Clock Controller</span><span class="flow-arrow" aria-hidden="true">&#8594;</span></span>
+        <span class="flow-unit"><span class="flow-step flow-future">Custom Microcontroller</span><span class="flow-arrow" aria-hidden="true">&#8594;</span></span>
+        <span class="flow-unit"><span class="flow-step flow-future">AI Accelerator</span></span>
       </p>
       <p class="pipeline-note">Target hardware: Gowin GW1NR-9C, 8,640 LUTs, 27&nbsp;MHz oscillator, 4.3&Prime; LCD. The UART module from Stage 1 carries forward as an IP block into Stage 2.</p>
     </div>
