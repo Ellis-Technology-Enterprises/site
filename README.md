@@ -2,7 +2,7 @@
 
 Public site for Ellis Technology Enterprises LLC, a Virginia hardware company working on edge AI accelerators, contract R&D, and eventually consumer hardware, funded through grants and contract work instead of venture capital.
 
-Live site: `https://mintythecoder.github.io/ellis-technology-enterprises/` (update once GitHub Pages is enabled)
+Live site: `https://ellis-technology-enterprises.github.io/site/`
 
 Founder portfolio: [mintythecoder.github.io/portfolio](https://mintythecoder.github.io/portfolio/)
 
