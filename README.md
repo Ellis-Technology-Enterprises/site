@@ -9,19 +9,3 @@ Founder portfolio: [mintythecoder.github.io/portfolio](https://mintythecoder.git
 ## Stack
 
 Static HTML, CSS, and vanilla JS. No build step. Deployed via GitHub Pages.
-
-## Local dev
-
-Open `index.html` directly, or serve it:
-
-```
-python3 -m http.server 8000
-```
-
-## Structure
-
-```
-index.html
-styles.css
-script.js
-```
